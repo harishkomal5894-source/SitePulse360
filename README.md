@@ -3,7 +3,7 @@
 
 ## Project Overview
 
- SitePulse 360 is a simulated device health monitoring platform designe to monitor customer sites and track the health status of connected infrastructure devices.
+ SitePulse 360 is a simulated device health monitoring platform designed to monitor customer sites and track the health status of connected infrastructure devices.
 
 
     Project Goals:
