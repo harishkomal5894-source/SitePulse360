@@ -28,9 +28,4 @@ Currently under development.
 - Monitor camera availability.
 - Track router and switch health.
 - Identify offline infrastructure devices.
-- Maintain device health status.## Device Monitoring Module
-
-- Monitor camera availability.
-- Track router and switch health.
-- Identify offline infrastructure devices.
 - Maintain device health status.
