@@ -29,3 +29,10 @@ Currently under development.
 - Track router and switch health.
 - Identify offline infrastructure devices.
 - Maintain device health status.
+
+## Device Reporting Module
+
+- Generate daily device health reports.
+- Track offline and online device counts.
+- Maintain customer site-wise monitoring summaries.
+- Support technical teams with infrastructure health reports.
